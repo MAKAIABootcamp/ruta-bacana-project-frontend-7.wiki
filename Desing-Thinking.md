@@ -1,0 +1,1 @@
+En en siguiente enlace compartimos el trabajo elaborado para la primera entrega de Desing thinking [Documento Ruta Bacana](https://drive.google.com/drive/folders/13n_-3o9M9XWTcgf81-PwOxi0mwzSnf6F?usp=drive_link)
