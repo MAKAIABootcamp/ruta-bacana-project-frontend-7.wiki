@@ -114,6 +114,10 @@
 
 ###
 
+<h2 align="left">Git</h2>
+
+###
+
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
 </div>
@@ -121,6 +125,10 @@
 ###
 
 <p align="left">Git is a version control system.</p>
+
+###
+
+<h2 align="left">GitHub</h2>
 
 ###
 
