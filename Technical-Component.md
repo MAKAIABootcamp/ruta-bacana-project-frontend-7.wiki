@@ -1,143 +1,36 @@
 <h1 align="center">User Interface (UI) Design Tools</h1>
 
-###
-
-<h2 align="left">Figma</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-</div>
+| Tool  | Description | Icon |
+|-------|-------------|------|
+| **Figma** | Figma is a powerful web-based design and prototyping tool that enables teams to collaborate in real-time, crafting exceptional user interfaces (UI) and user experiences (UX). | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma logo" /> |
 
 ###
 
-<p align="left">Is a web-based design and prototyping tool that allows teams to collaborate in real time on creating user interfaces (UI) and user experiences (UX).</p>
+<h1 align="center">Front End Technologies</h1>
+
+| Technology | Description | Icon |
+|------------|-------------|------|
+| **React** | React is a JavaScript library for building dynamic and interactive user interfaces. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React logo" /> |
+| **HTML5** | HTML5 is the standard markup language for creating and structuring content on the web. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5 logo" /> |
+| **CSS3** | CSS3 is the latest evolution of the Cascading Style Sheets language, bringing new features and capabilities for styling web pages. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3 logo" /> |
+| **Sass** | Sass is a CSS preprocessor that allows for more efficient, organized, and reusable stylesheets. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="Sass logo" /> |
+| **JavaScript** | JavaScript is a versatile programming language essential for creating interactive and dynamic web applications. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript logo" /> |
+| **Vite** | Vite is a next-generation frontend build tool that is extremely fast and optimized for modern JavaScript and TypeScript projects. | <img src="https://vitejs.dev/logo.svg" height="40" alt="Vite logo" /> |
 
 ###
 
-<h1 align="center">Front End Tecnologies</h1>
+<h1 align="center">Back End Technologies</h1>
 
-###
-
-<h2 align="left">React</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-</div>
-
-###
-
-<p align="left">It is a JavaScript library for building user interfaces</p>
-
-###
-
-<h2 align="left">HTML5</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-</div>
-
-###
-
-<p align="left">It is the standard markup language for creating web pages.</p>
-
-###
-
-<h2 align="left">CSS3</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-</div>
-
-###
-
-<p align="left">It is a CSS preprocessor that allows you to write styles in a more organized and efficient way.</p>
-
-###
-
-<h2 align="left">Sass</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-</div>
-
-###
-
-<p align="left">It is a CSS preprocessor that allows you to write styles in a more organized and efficient way</p>
-
-###
-
-<h2 align="left">JavaScript</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-</div>
-
-###
-
-<p align="left">JavaScript is a fundamental programming language for web development and is mainly used on the client side</p>
-
-###
-
-<h2 align="left">Vite</h2>
-
-###
-
-<p align="left">It is a frontend project building tool for JavaScript and TypeScript.</p>
-
-###
-
-<h1 align="center">Back End Tecnologies</h1>
-
-###
-
-<h2 align="left">Firebase</h2>
-
-###
-
-<p align="left">It is a mobile and web application development platform that provides a variety of backend services such as real-time databases, user authentication, file storage, among others.</p>
+| Technology | Description | Icon |
+|------------|-------------|------|
+| **Firebase** | Firebase is a comprehensive platform for mobile and web application development, offering a suite of backend services like real-time databases, authentication, and file storage. | <img src="https://firebase.google.com/downloads/brand-guidelines/PNG/logo-vertical.png" height="40" alt="Firebase logo" /> |
 
 ###
 
 <h1 align="center">Version Control</h1>
 
-###
+| Tool  | Description | Icon |
+|-------|-------------|------|
+| **Git** | Git is a widely-used version control system that allows developers to track changes and collaborate on code efficiently. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git logo" /> |
+| **GitHub** | GitHub is a popular code hosting platform that facilitates collaboration and version control, making it easier to manage and share code repositories. | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub logo" /> |
 
-<h2 align="left">Git</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-</div>
-
-###
-
-<p align="left">Git is a version control system.</p>
-
-###
-
-<h2 align="left">GitHub</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-</div>
-
-###
-
-<p align="left">Is a code hosting platform that allows you to collaborate with other developers and manage your code repository.</p>
-
-###
